@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Offener Ganztag (OGS) – Volkeningschule Bielefeld</title>
+  <meta name="description" content="Offener Ganztag an der Volkeningschule: Infos für Eltern, Tagesablauf, Speiseplan, Konzept und Leitbild.">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- SCHRIFTEN: Im Prototyp über Google Fonts geladen.
+       Für den Live-Betrieb bitte lokal einbinden (DSGVO), siehe KONZEPT.md. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/menu.js" defer></script>
+</head>
+<body class="theme-ogs">
+
+<a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===== SVG-SPRITE: handgezeichnete Doodles und Icons =====
+     Einbinden mit <svg class="icon" viewBox="0 0 48 48"><use href="#i-…"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- Doodles -->
+    <!-- Icons -->
+    <symbol id="i-krank" viewBox="0 0 48 48"><path d="M8.5 9.5h31.5l-.3 22.8-18.5.2-7.5 8-.2-8.2-5.3-.3zM24 14.5v12M18 20.5h12"/></symbol>
+    <symbol id="i-kalender" viewBox="0 0 48 48"><path d="M10.5 10h27c1.8 0 3 1.2 3 3v24.5c0 1.8-1.2 3-3 3h-27c-1.8 0-3-1.2-3-3V13c0-1.8 1.2-3 3-3zM7.5 19.5h33M16 5.5V14M32 5.5V14M15.5 27h3M23 27h3M30.5 27h3M15.5 33.5h3M23 33.5h3"/></symbol>
+    <symbol id="i-teller" viewBox="0 0 48 48"><path d="M28 12.5c8 0 14 6 14 13.8S36 40 28 40s-14-6-14-13.7 6-13.8 14-13.8zM28 20c3.8 0 6.5 2.7 6.5 6.3s-2.7 6.2-6.5 6.2-6.5-2.6-6.5-6.2S24.2 20 28 20zM7.5 8v32M3.5 8v9c0 3 1.5 4.5 4 4.5s4-1.5 4-4.5V8"/></symbol>
+    <symbol id="i-blatt" viewBox="0 0 48 48"><path d="M12.5 6h17l8.5 8.5-.3 27.5-25.4-.2zM29.5 6v8.5H38M18 24.5h13M18 31h13M18 18h5.5"/></symbol>
+    <symbol id="i-tuete" viewBox="0 0 48 48"><path d="M13.5 15.5L27 44l9.5-30.5M11 15.5c1-7 5-7 7.5-1.5 1-7.5 6-7.5 7.8-.5 2-7 7-6.5 7 .5 2.5-4.5 6-3.5 5.7 1M17.8 24.5l15.7-3M22 33.5l8.7-2"/></symbol>
+    <symbol id="i-telefon" viewBox="0 0 48 48"><path d="M13 7.5c-4.5 2-5 6.5-3.5 11.5 3 9.5 10 16.5 19.5 20 5 1.7 9 .5 11-3.5l-8.5-6.5-4 3.5c-5-2.5-8.5-6.5-11-11.5l3.8-3.7z"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 48 48"><path d="M8.5 11.5h31c1.7 0 2.5.8 2.5 2.5v20.5c0 1.7-.8 2.5-2.5 2.5h-31C6.8 37 6 36.2 6 34.5V14c0-1.7.8-2.5 2.5-2.5zM7 13.5l17 13.2 17-13.2"/></symbol>
+    <symbol id="i-uhr" viewBox="0 0 48 48"><path d="M24 7c9.7 0 17 7.3 17 17s-7.3 17-17 17S7 33.7 7 24 14.3 7 24 7zM24 14v10.5l7 5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 48 48"><path d="M24 43.5C14.5 31 10 24.5 10 18.5 10 10.5 16 5 24 5s14 5.5 14 13.5c0 6-4.5 12.5-14 25zM24 13.5c3 0 5 2 5 5s-2 5-5 5-5-2-5-5 2-5 5-5z"/></symbol>
+    <symbol id="i-fax" viewBox="0 0 48 48"><path d="M13 16V6.5h22V16M10 16h28c2 0 3.5 1.5 3.5 3.5V33H6.5V19.5c0-2 1.5-3.5 3.5-3.5zM13 28h22v13.5H13zM18 33.5h12M33 21.5h2"/></symbol>
+    <symbol id="i-haken" viewBox="0 0 48 48"><path d="M8 25.5l10.5 11L40 11"/></symbol>
+    <symbol id="i-weiter" viewBox="0 0 48 48"><path d="M7 24.5h33M28.5 13L40 24.5 28.5 36"/></symbol>
+    <symbol id="i-runter" viewBox="0 0 48 48"><path d="M10 17l14 14 14-14"/></symbol>
+    <symbol id="i-download" viewBox="0 0 48 48"><path d="M24 6v24M13.5 20.5L24 31l10.5-10.5M8 40.5h32"/></symbol>
+    <symbol id="i-bus" viewBox="0 0 48 48"><path d="M12 7h24c2.5 0 4 1.5 4 4v25H8V11c0-2.5 1.5-4 4-4zM8 25h32M13 36v5.5M35 36v5.5M14 30.5h2.5M31.5 30.5H34M14 13h20"/></symbol>
+    <symbol id="i-person" viewBox="0 0 48 48"><path d="M24 7c5 0 8.5 3.5 8.5 8.5S29 24 24 24s-8.5-3.5-8.5-8.5S19 7 24 7zM7.5 42c.5-9 7-13.5 16.5-13.5S40 33 40.5 42"/></symbol>
+    <!-- Silhouette für Team-Karten ohne Foto -->
+    <symbol id="p-silhouette" viewBox="0 0 100 90"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M50 14c11 0 19 8 19 19.5S61 53 50 53s-19-8-19-19.5S39 14 50 14zM12 90c1-19 16-28 38-28s37 9 38 28M42 36c3 4 13 4 16 0"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== KOPFBEREICH ===== -->
+<header class="site-header">
+  <div class="container site-header__inner">
+
+    <!-- LOGO: echtes Schullogo, lädt vorerst von der alten Website. Später lokal und als Vektordatei einbinden (logo-volkeningschule.svg). -->
+    <a class="logo" href="index.html" aria-label="Volkeningschule Bielefeld – zur Startseite">
+      <img class="logo__bild" src="assets/img/logo-volkeningschule.png" width="640" height="365" alt="Logo der Volkeningschule: drei gezeichnete Kinder, darunter „Leben und Lernen im Stadtteil“">
+    </a>
+
+    <button class="burger" type="button" aria-expanded="false" aria-controls="hauptmenue">
+      <span class="burger__box" aria-hidden="true"><span></span></span>
+      Menü
+    </button>
+
+    <!-- HAUPTNAVIGATION: 6 Punkte. Links mit href="#" führen zu Seiten, die im Prototyp noch nicht gebaut sind. -->
+    <nav class="nav" id="hauptmenue" aria-label="Hauptnavigation">
+      <ul class="nav__list">
+
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sub-aktuelles">
+            Aktuelles <svg class="icon nav__chev" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-runter"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-aktuelles">
+            <li><a href="index.html#aktuelles">Mitteilungen</a></li>
+            <li><a href="index.html#termine">Termine</a></li>
+            <li><a href="#">Schulleben</a></li>
+            <li><a href="#">Wettbewerbe</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sub-wir">
+            Das sind wir <svg class="icon nav__chev" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-runter"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-wir">
+            <li><a href="das-sind-wir.html">Übersicht und Team</a></li>
+            <li><a href="das-sind-wir.html#schulleitung">Schulleitung</a></li>
+            <li><a href="das-sind-wir.html#sekretariat">Sekretariat</a></li>
+            <li><a href="das-sind-wir.html#hausmeister">Hausmeister</a></li>
+            <li><a href="das-sind-wir.html#sozialteam">Sozialteam</a></li>
+            <li><a href="das-sind-wir.html#schulpflegschaft">Schulpflegschaft</a></li>
+            <li><a href="das-sind-wir.html#gebaeude">Schulgebäude und Gelände</a></li>
+            <li><a href="#">Förderverein</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sub-lernen">
+            Lernen <svg class="icon nav__chev" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-runter"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-lernen">
+            <li><a href="#">Unser Profil</a></li>
+            <li><a href="#">Unterrichtsentwicklung</a></li>
+            <li><a href="#">Selbstständiges Lernen</a></li>
+            <li><a href="#">Fördern und Fordern</a></li>
+            <li><a href="#">Soziales Lernen</a></li>
+            <li><a href="#">Gemeinsames Lernen</a></li>
+            <li><a href="#">Schule im Stadtteil</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item">
+          <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="sub-eltern">
+            Für Eltern <svg class="icon nav__chev" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-runter"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-eltern">
+            <li><a href="#">Alles auf einen Blick</a></li>
+            <li><a href="kontakt.html#krankmeldung">Krankmeldung</a></li>
+            <li><a href="#">Organisatorisches</a></li>
+            <li><a href="#">Schulanfänger</a></li>
+            <li><a href="#">Weiterführende Schulen</a></li>
+            <li><a href="#">Formularcenter</a></li>
+            <li><a href="#">Links und Apps</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item">
+          <button class="nav__toggle is-current" type="button" aria-expanded="false" aria-controls="sub-ogs">
+            Ganztag <svg class="icon nav__chev" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-runter"/></svg>
+          </button>
+          <ul class="nav__sub" id="sub-ogs">
+            <li><a href="offener-ganztag.html" aria-current="page">Offener Ganztag (OGS)</a></li>
+            <li><a href="offener-ganztag.html#infos">Infos für Eltern</a></li>
+            <li><a href="offener-ganztag.html#speiseplan">Speiseplan</a></li>
+            <li><a href="offener-ganztag.html#konzept">Konzept</a></li>
+            <li><a href="offener-ganztag.html#leitbild">Leitbild</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item nav__item--cta">
+          <a class="nav__link" href="kontakt.html">Kontakt</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhalt">
+
+  <!-- ===== SEITENKOPF ===== -->
+  <section class="page-hero" aria-labelledby="seiten-titel">
+    <div class="container page-hero__inner">
+      <div>
+        <nav class="breadcrumb" aria-label="Sie sind hier">
+          <ol><li><a href="index.html">Startseite</a></li><li aria-current="page">Offener Ganztag</li></ol>
+        </nav>
+        <p class="eyebrow">Nach dem Unterricht geht es weiter</p>
+        <h1 id="seiten-titel">Offener Ganztag</h1>
+        <p class="lead">Essen, lernen, spielen, zur Ruhe kommen: In der OGS verbringen Kinder den Nachmittag gemeinsam – begleitet von einem festen Team.</p>
+      </div>
+      <div class="page-hero__art">
+        <!-- BILD: ogs-kopf.jpg – später ersetzen (Hochformat, ca. 800 × 1000 px) -->
+        <div class="maske maske--bogen">
+          <img src="https://images.unsplash.com/photo-1564429238817-393bd4286b2d?auto=format&amp;fit=crop&amp;q=70&amp;w=800&amp;h=1000" width="800" height="1000" alt="Basteltisch mit Farbtöpfen und Buchstaben aus Holz">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== UNTERNAVIGATION ===== -->
+  <nav class="subnav container" aria-label="Auf dieser Seite">
+    <p class="subnav__label">Auf dieser Seite</p>
+    <ul>
+      <li><a href="#infos">Infos für Eltern</a></li>
+      <li><a href="#tag">Ein Tag in der OGS</a></li>
+      <li><a href="#speiseplan">Speiseplan</a></li>
+      <li><a href="#konzept">Konzept</a></li>
+      <li><a href="#leitbild">Leitbild</a></li>
+      <li><a href="#anmeldung">Anmeldung</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== INFOS FÜR ELTERN ===== -->
+  <section class="section" id="infos" aria-labelledby="infos-titel">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Das Wichtigste zuerst</p>
+          <h2 id="infos-titel">Infos für Eltern</h2>
+          <p>Die Angaben auf dieser Seite sind Beispiele und werden noch mit dem OGS-Team abgestimmt. <span class="ph">[PLATZHALTER]</span></p>
+        </div>
+      </div>
+
+      <div class="grid grid--4">
+        <div class="fakt">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-uhr"/></svg>
+          <h3>Betreuungszeiten</h3>
+          <p>An Schultagen nach dem Unterricht bis 16:00 Uhr. <span class="ph">[PLATZHALTER]</span></p>
+        </div>
+        <div class="fakt">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-kalender"/></svg>
+          <h3>Ferien und freie Tage</h3>
+          <p>In vielen Ferienwochen und an unterrichtsfreien Tagen gibt es Betreuung – mit Anmeldung. <span class="ph">[PLATZHALTER]</span></p>
+        </div>
+        <div class="fakt">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-blatt"/></svg>
+          <h3>Kosten</h3>
+          <p>Der Elternbeitrag richtet sich nach dem Einkommen. Dazu kommt das Geld für das Mittagessen. <span class="ph">[PLATZHALTER]</span></p>
+        </div>
+        <div class="fakt">
+          <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-person"/></svg>
+          <h3>Abholen</h3>
+          <p>Feste Abholzeiten geben den Kindern Ruhe: 15:00 Uhr und 16:00 Uhr. <span class="ph">[PLATZHALTER]</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EIN TAG IN DER OGS ===== -->
+  <section class="section section--soft" id="tag" aria-labelledby="tag-titel">
+    <div class="container split split--top">
+      <div>
+        <p class="eyebrow">So läuft es ab</p>
+        <h2 id="tag-titel">Ein Tag in der OGS</h2>
+        <p>Jeder Nachmittag hat denselben Rhythmus. Das gibt Kindern Sicherheit – und lässt trotzdem viel Platz für eigene Ideen.</p>
+        <p class="kindertext">Für Kinder: Du entscheidest mit, was du am Nachmittag machst!</p>
+        <!-- BILD: ogs-nachmittag.jpg – später ersetzen (Querformat, ca. 900 × 675 px) -->
+        <div class="maske maske--kissen mt-6" style="border: var(--border)">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&amp;fit=crop&amp;q=70&amp;w=900&amp;h=675" width="900" height="675" loading="lazy" alt="Bastelmaterial auf einem Tisch: Schere, Klebeband und Papier">
+        </div>
+      </div>
+
+      <ol class="ablauf">
+        <li><time>11:30</time><div><h3>Ankommen</h3><p>Die Kinder kommen nach dem Unterricht in ihre Gruppe.</p></div></li>
+        <li><time>12:00</time><div><h3>Mittagessen</h3><p>Wir essen gemeinsam in der Mensa – in zwei Runden.</p></div></li>
+        <li><time>13:30</time><div><h3>Lernzeit</h3><p>Die Kinder arbeiten an ihren Aufgaben. Wir helfen, wenn es hakt.</p></div></li>
+        <li><time>14:15</time><div><h3>Freie Zeit und AGs</h3><p>Draußen spielen, bauen, basteln, Sport oder eine AG.</p></div></li>
+        <li><time>16:00</time><div><h3>Abholen</h3><p>Die OGS endet. Bis morgen!</p></div></li>
+      </ol>
+    </div>
+    <p class="container small mt-5 mb-0"><span class="ph">[PLATZHALTER: Uhrzeiten und Ablauf bitte mit dem OGS-Team abstimmen]</span></p>
+  </section>
+
+  <!-- ===== SPEISEPLAN ===== -->
+  <section class="section" id="speiseplan" aria-labelledby="speiseplan-titel">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Guten Appetit</p>
+          <h2 id="speiseplan-titel">Speiseplan</h2>
+          <p>Jeden Tag gibt es ein warmes Essen, dazu Rohkost oder Obst und Wasser. Es gibt immer auch ein Gericht ohne Fleisch.</p>
+        </div>
+        <!-- DATEI: speiseplan-aktuelle-woche.pdf – später verlinken -->
+        <a class="btn btn--ghost" href="#"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-download"/></svg> Speiseplan als PDF</a>
+      </div>
+
+      <div class="tabelle-wrap" tabindex="0" role="region" aria-label="Speiseplan der Woche, seitlich verschiebbar">
+        <table class="speiseplan">
+          <caption>Woche vom 16. bis 20. November 2026 <span class="ph">[PLATZHALTER]</span></caption>
+          <thead>
+            <tr><th scope="col">Tag</th><th scope="col">Hauptgericht</th><th scope="col">Vegetarisch</th><th scope="col">Nachtisch</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Montag</th><td>Nudeln mit Tomatensoße</td><td>wie Hauptgericht</td><td>Apfel</td></tr>
+            <tr><th scope="row">Dienstag</th><td>Hähnchen mit Reis und Möhren</td><td>Gemüse-Reis-Pfanne</td><td>Joghurt</td></tr>
+            <tr><th scope="row">Mittwoch</th><td>Kartoffelsuppe mit Brötchen</td><td>wie Hauptgericht</td><td>Banane</td></tr>
+            <tr><th scope="row">Donnerstag</th><td>Fischstäbchen mit Kartoffelpüree</td><td>Gemüsefrikadelle mit Püree</td><td>Quarkspeise</td></tr>
+            <tr><th scope="row">Freitag</th><td>Pfannkuchen mit Apfelmus</td><td>wie Hauptgericht</td><td>Obstsalat</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted mt-5">Ihr Kind hat eine Allergie oder isst bestimmte Dinge nicht? Sagen Sie uns bitte Bescheid. Wir finden eine Lösung.</p>
+    </div>
+  </section>
+
+  <!-- ===== KONZEPT ===== -->
+  <section class="section section--white" id="konzept" aria-labelledby="konzept-titel">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="eyebrow">Darauf achten wir</p>
+          <h2 id="konzept-titel">Unser Konzept</h2>
+          <p>Schule und OGS gehören bei uns zusammen. Lehrkräfte und OGS-Team sprechen sich ab und haben jedes Kind gemeinsam im Blick. <span class="ph">[PLATZHALTER: Konzepttext]</span></p>
+        </div>
+      </div>
+
+      <div class="grid grid--3">
+        <div class="card card--leit">
+          <h3>Lernen begleiten</h3>
+          <p>In der Lernzeit arbeiten Kinder in Ruhe. Sie bekommen Hilfe, lernen aber auch, selbst eine Lösung zu suchen.</p>
+        </div>
+        <div class="card card--leit">
+          <h3>Bewegen und spielen</h3>
+          <p>Nach dem Unterricht brauchen Kinder Bewegung. Deshalb sind wir jeden Tag draußen – bei fast jedem Wetter.</p>
+        </div>
+        <div class="card card--leit">
+          <h3>Mitbestimmen</h3>
+          <p>Kinder reden mit: bei Regeln, bei Angeboten und beim Essen. So lernen sie, Verantwortung zu übernehmen.</p>
+        </div>
+      </div>
+      <!-- DATEI: ogs-konzept.pdf – später verlinken -->
+      <p class="mt-6 mb-0"><a class="textlink" href="#">Das ganze Konzept lesen (PDF) <svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-download"/></svg></a></p>
+    </div>
+  </section>
+
+  <!-- ===== LEITBILD ===== -->
+  <section class="section" id="leitbild" aria-labelledby="leitbild-titel">
+    <div class="container">
+      <div class="leitbild on-dark">
+        <h2 id="leitbild-titel">Unser Leitbild</h2>
+        <blockquote>
+          <p class="mb-0">Jedes Kind soll gern kommen – und sich bei uns sicher fühlen. <span class="ph">[PLATZHALTER]</span></p>
+        </blockquote>
+        <ul>
+          <li><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-haken"/></svg><span>Wir gehen freundlich und ehrlich miteinander um.</span></li>
+          <li><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-haken"/></svg><span>Wir nehmen jedes Kind so an, wie es ist.</span></li>
+          <li><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-haken"/></svg><span>Wir arbeiten eng mit Eltern und Lehrkräften zusammen.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANMELDUNG & KONTAKT OGS ===== -->
+  <section class="section" id="anmeldung" style="padding-top: 0" aria-labelledby="anmeldung-titel">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="anmeldung-titel">Sie möchten Ihr Kind anmelden?</h2>
+          <p class="mt-5">Die Plätze werden jedes Jahr neu vergeben. Sprechen Sie uns an – wir erklären Ihnen gern alles. <span class="ph">[PLATZHALTER: Frist, Ansprechperson, Telefon OGS]</span></p>
+        </div>
+        <div class="cta__actions">
+          <!-- DATEI: ogs-anmeldung.pdf – später verlinken -->
+          <a class="btn" href="#"><svg class="icon" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-download"/></svg> Anmeldeformular (PDF)</a>
+          <a class="btn btn--ghost" href="kontakt.html">Kontakt aufnehmen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FUSSBEREICH ===== -->
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div>
+        <a class="logo footer__logo" href="index.html" aria-label="Volkeningschule Bielefeld – zur Startseite">
+      <img class="logo__bild" src="assets/img/logo-volkeningschule.png" width="640" height="365" alt="Logo der Volkeningschule: drei gezeichnete Kinder, darunter „Leben und Lernen im Stadtteil“">
+    </a>
+        <p class="footer__claim">Leben und Lernen im Stadtteil</p>
+      </div>
+
+      <div>
+        <h2>Kontakt</h2>
+        <address>
+          <p>Petristraße 48<br>33609 Bielefeld</p>
+          <!-- bitte prüfen: Auf der alten Website stehen andere Nummern (0521 / 51 88 89 0, Fax 0521 / 51 88 89 3) -->
+          <p>
+            Telefon <a href="tel:+4952155799160">0521 / 557 99 16 0</a><br>
+            Fax 0521 / 557 99 16 15<br>
+            <a href="mailto:volkeningschule@bielefeld.de">volkeningschule@bielefeld.de</a>
+          </p>
+        </address>
+      </div>
+
+      <nav aria-label="Schnelllinks">
+        <h2>Schnell gefunden</h2>
+        <ul>
+          <li><a href="kontakt.html#krankmeldung">Kind krankmelden</a></li>
+          <li><a href="index.html#termine">Termine</a></li>
+          <li><a href="offener-ganztag.html#speiseplan">Speiseplan OGS</a></li>
+          <li><a href="#">Formulare</a></li>
+          <li><a href="#">Schulanmeldung</a></li>
+          <li><a href="#">Förderverein</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Rechtliches">
+        <h2>Rechtliches</h2>
+        <ul>
+          <li><a href="#">Impressum</a></li>
+          <li><a href="#">Datenschutz</a></li>
+          <li><a href="#">Barrierefreiheit</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2026 Volkeningschule · Städtische Grundschule der Stadt Bielefeld</p>
+      <p>Prototyp – Beispielbilder: Unsplash</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
